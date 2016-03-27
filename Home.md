@@ -13,5 +13,39 @@ The project aims to recreate Scientific FORTH book in LaTeX as non-commercial fr
 * Convert pdf's into text - **Done** (Completed using tesseract-ocr)
 * Create LaTeX document class for book -
 * Convert text to LaTeX -
+  * Chapter 1
+    * Text - **Done**
+    * Tables/Pictures -
+  * Chapter 2
+    * Text - 
+    * Tables/Pictures -
+  * Chapter 3
+    * Text - 
+    * Tables/Pictures -
+  * Chapter 4
+    * Text - 
+    * Tables/Pictures -
+  * Chapter 5
+    * Text - 
+    * Tables/Pictures -
+  * Chapter 6
+    * Text - 
+    * Tables/Pictures -
+  * Chapter 7
+    * Text -
+    * Tables/Pictures -
+  * Chapter 8
+    * Text -
+    * Tables/Pictures -
+  * Chapter 9
+    * Text -
+    * Tables/Pictures -
+  * Chapter 10
+    * Text -
+    * Tables/Pictures -
+  * Chapter 11
+    * Text -
+    * Tables/Pictures -
+
 * Proofread!! - 
 * Compile and release -
