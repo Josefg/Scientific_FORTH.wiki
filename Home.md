@@ -1,0 +1,17 @@
+## Welcome to the Scientific_FORTH wiki!
+
+###  History
+Julian V. Noble wrote Scientific FORTH in 1992. Scientific FORTH became a classic FORTH programming guide. Unfortunately, Julian V. Noble died in 2007. Currently, Scientific FORTH is no longer in print. In 2014, Harriet Noble, Julian's widow, gave permission to create a free non-commercial version of Scientific FORTH for the internet. This repository hopes to serve as the basis of this project.
+
+### Project Goal
+The project aims to recreate Scientific FORTH book in LaTeX as non-commercial free book.
+
+### Roadmap
+* Secure copyright permission from Harriet Noble - **Done** 
+* Scan book to pdf - **Done** (Completed with the help of the http://www.paperupgrade.org/)
+* Split chapters into files - **Done**
+* Convert pdf's into text - **Done** (Completed using tesseract-ocr)
+* Create LaTeX document class for book -
+* Convert text to LaTeX -
+* Proofread!! - 
+* Compile and release -
