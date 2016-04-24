@@ -20,10 +20,10 @@ Each chapter has been ocr'd. Some of the chapters are quite long and split into 
     * Text - **Done**
     * Tables/Pictures -
   * Chapter 2
-    * Text - 
+    * Text - **In Progress**
     * Tables/Pictures -
   * Chapter 3
-    * Text - 
+    * Text - **In Progress**
     * Tables/Pictures -
   * Chapter 4
     * Text - 
