@@ -20,7 +20,7 @@ Each chapter has been ocr'd. Some of the chapters are quite long and split into 
 * Scan book to pdf - **Done** (Completed with the help of the http://www.paperupgrade.org/)
 * Split chapters into files - **Done**
 * Convert pdf's into text - **Done** (Completed using tesseract-ocr)
-* Create LaTeX document class for book -
+* Create LaTeX document class for book - **In Progress**
 * Convert text to light/ formatted LaTeX -
   * Chapter 1
     * Tex file - **Needs work**
