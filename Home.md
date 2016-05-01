@@ -7,13 +7,13 @@ Julian V. Noble wrote Scientific FORTH in 1992. Scientific FORTH became a classi
 The project aims to recreate Scientific FORTH book in LaTeX as non-commercial free book. The hope is FORTH community will help convert the book, much like the [Thinking FORTH](http://thinking-forth.sourceforge.net/) project.
 
 ### Text to LaTeX
-Each chapter has been ocr'd. Some of the chapters are quite long and split into multiple sections. Chapter 1 has been converted into light LaTeX, i.e. formatting, bolding, and lists.
+Each chapter has been ocr'd. Some of the chapters are quite long and split into multiple sections. Chapter 1 has been converted into light LaTeX, i.e. formatting, bolding, and lists. Chapter 2 has heavier formatting.
 * Commands
-  * \bc{ code }   - bolds inline code
-  * \regc{ code } -       inline code
+  * \bc{ code }                             - inline code bolded
+  * \regc{ code }                           - inline code
   * \TallC{first letter}{rest of word}      - Spans the first letter across two lines
   * \leftbar[1\linewidth] stuff \endleftbar - Creates a vertical bar to the left of the paragraph
-  * \dotrule{1\textwidth} - adds a horizontal dotted line across the page.
+  * \dotrule{1\textwidth}                   - adds a horizontal dotted line across the page.
 
 ### Roadmap
 * Secure copyright permission from Harriet Noble - **Done** 
