@@ -1,4 +1,4 @@
-## Welcome to the Scientific_FORTH wiki!
+## Welcome to the Scientific FORTH wiki!
 
 ###  History
 Julian V. Noble wrote Scientific FORTH in 1992. Scientific FORTH became a classic FORTH programming guide. Unfortunately, Julian V. Noble died in 2007. Currently, Scientific FORTH is no longer in print. In 2014, Harriet Noble, Julian's widow, gave permission to create a free non-commercial version of Scientific FORTH for the internet. This repository hopes to serve as the basis of this project.
@@ -8,6 +8,12 @@ The project aims to recreate Scientific FORTH book in LaTeX as non-commercial fr
 
 ### Text to LaTeX
 Each chapter has been ocr'd. Some of the chapters are quite long and split into multiple sections. Chapter 1 has been converted into light LaTeX, i.e. formatting, bolding, and lists.
+* Commands
+  * \bc{ code }   - bolds inline code
+  * \regc{ code } -       inline code
+  * \TallC{first letter}{rest of word}      - Spans the first letter across two lines
+  * \leftbar[1\linewidth] stuff \endleftbar - Creates a vertical bar to the left of the paragraph
+  * \dotrule{1\textwidth} - adds a horizontal dotted line across the page.
 
 ### Roadmap
 * Secure copyright permission from Harriet Noble - **Done** 
@@ -17,13 +23,13 @@ Each chapter has been ocr'd. Some of the chapters are quite long and split into 
 * Create LaTeX document class for book -
 * Convert text to light/ formatted LaTeX -
   * Chapter 1
-    * Text - **Done**
+    * Tex file - **Needs work**
     * Tables/Pictures -
   * Chapter 2
-    * Text - **In Progress**
+    * Tex file - **In Progress**
     * Tables/Pictures -
   * Chapter 3
-    * Text - **In Progress**
+    * Tex file - **In Progress**
     * Tables/Pictures -
   * Chapter 4
     * Text - 
