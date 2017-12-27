@@ -11,7 +11,7 @@ Each chapter has been ocr'd. Some of the chapters are quite long and split into 
 * Commands
   * \bc{ code }                             - inline code bolded
   * \regc{ code }                           - inline code
-  * \TallC{first letter}{rest of word}      - Spans the first letter across two lines
+  * \TallC{word}                            - Spans the first letter across two lines
   * \leftbar[1\linewidth] stuff \endleftbar - Creates a vertical bar to the left of the paragraph
   * \dotrule{1\textwidth}                   - adds a horizontal dotted line across the page.
 
@@ -23,34 +23,34 @@ Each chapter has been ocr'd. Some of the chapters are quite long and split into 
 * Create LaTeX document class for book - **In Progress**
 * Convert text to light/ formatted LaTeX -
   * Chapter 1
-    * Tex file - **Needs work**
+    * Tex file - **Done**
     * Tables/Pictures -
   * Chapter 2
-    * Tex file - **In Progress**
+    * Tex file - **Done**
     * Tables/Pictures -
   * Chapter 3
-    * Tex file - **In Progress**
+    * Tex file - 
     * Tables/Pictures -
   * Chapter 4
-    * Text - 
+    * Tex file - **Done**
     * Tables/Pictures -
   * Chapter 5
-    * Text - 
+    * Tex file - **Done**
     * Tables/Pictures -
   * Chapter 6
-    * Text - 
+    * Tex file - **Done**
     * Tables/Pictures -
   * Chapter 7
-    * Text -
+    * Tex file - **Done**
     * Tables/Pictures -
   * Chapter 8
-    * Text -
+    * Tex file - **In Progress**
     * Tables/Pictures -
   * Chapter 9
     * Text -
     * Tables/Pictures -
   * Chapter 10
-    * Text -
+    * Tex file - **Done** Completed by NPrescott
     * Tables/Pictures -
   * Chapter 11
     * Text -
