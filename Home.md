@@ -11,7 +11,7 @@ Each chapter has been ocr'd. Some of the chapters are quite long and split into 
 * Commands
   * \bc{ code }                             - inline code bolded
   * \regc{ code }                           - inline code
-  * \TallC{word}                            - Spans the first letter across two lines
+  * \TallC{ word }                          - Spans the first letter across two lines
   * \leftbar[1\linewidth] stuff \endleftbar - Creates a vertical bar to the left of the paragraph
   * \dotrule{1\textwidth}                   - adds a horizontal dotted line across the page.
 
@@ -29,8 +29,8 @@ Each chapter has been ocr'd. Some of the chapters are quite long and split into 
     * Tex file - **Done**
     * Tables/Pictures -
   * Chapter 3
-    * Tex file - 
-    * Tables/Pictures -
+    * Tex file - **Done** Completed by ivand85
+    * Tables/Pictures - **Done** Completed by ivand85
   * Chapter 4
     * Tex file - **Done**
     * Tables/Pictures -
