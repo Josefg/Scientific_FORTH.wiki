@@ -14,6 +14,7 @@ Each chapter has been ocr'd. Some of the chapters are quite long and split into 
   * \TallC{ word }                          - Spans the first letter across two lines
   * \leftbar[1\linewidth] stuff \endleftbar - Creates a vertical bar to the left of the paragraph
   * \dotrule{1\textwidth}                   - adds a horizontal dotted line across the page.
+  * \sepfootnote{"two digit chapter"_"two digit foot note number"} - pulls footnote from footnotes.tex
 
 ### Roadmap
 * Secure copyright permission from Harriet Noble - **Done** 
@@ -21,7 +22,7 @@ Each chapter has been ocr'd. Some of the chapters are quite long and split into 
 * Split chapters into files - **Done**
 * Convert pdf's into text - **Done** (Completed using tesseract-ocr)
 * Create LaTeX document class for book - **In Progress**
-* Convert text to light/ formatted LaTeX -
+* Convert text to light/formatted LaTeX -
   * Chapter 1
     * Tex file - **Done**
     * Tables/Pictures -
@@ -47,7 +48,7 @@ Each chapter has been ocr'd. Some of the chapters are quite long and split into 
     * Tex file - **In Progress**
     * Tables/Pictures -
   * Chapter 9
-    * Text -
+    * Text - **In Progress** by ivand85
     * Tables/Pictures -
   * Chapter 10
     * Tex file - **Done** Completed by NPrescott
