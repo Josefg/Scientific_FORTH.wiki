@@ -25,7 +25,6 @@ Each chapter has been ocr'd. Some of the chapters are quite long and split into 
 * Convert text to light/formatted LaTeX -
   * Chapter 1
     * Tex file - **Done**
-    * Tables/Pictures -
   * Chapter 2
     * Tex file - **Done**
     * Tables/Pictures -
