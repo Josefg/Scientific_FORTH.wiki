@@ -27,7 +27,7 @@ Each chapter has been ocr'd. Some of the chapters are quite long and split into 
     * Tex file - **Done**
   * Chapter 2
     * Tex file - **Done**
-    * Tables/Pictures -
+    * Tables/Pictures - **Done**
   * Chapter 3
     * Tex file - **Done** Completed by ivand85
     * Tables/Pictures - **Done** Completed by ivand85
