@@ -24,38 +24,49 @@ Each chapter has been ocr'd. Some of the chapters are quite long and split into 
 * Create LaTeX document class for book - **In Progress**
 * Convert text to light/formatted LaTeX -
   * Chapter 1
-    * Tex file - **Done**
+    * Tex file        - **Done**
+    * Tables/Pictures - **None**
+    * Proof reading   - **Complete**
   * Chapter 2
-    * Tex file - **Done**
+    * Tex file        - **Done**
     * Tables/Pictures - **Done**
+    * Proof reading   -
   * Chapter 3
-    * Tex file - **Done** Completed by ivand85
+    * Tex file        - **Done** Completed by ivand85
     * Tables/Pictures - **Done** Completed by ivand85
+    * Proof Reading   - 
   * Chapter 4
-    * Tex file - **Done**
+    * Tex file        - **Done**
     * Tables/Pictures -
+    * Proof Reading   - 
   * Chapter 5
-    * Tex file - **Done**
+    * Tex file        - **Done**
     * Tables/Pictures -
+    * Proof Reading   - 
   * Chapter 6
-    * Tex file - **Done**
+    * Tex file        - **Done**
     * Tables/Pictures -
+    * Proof Reading   - 
   * Chapter 7
-    * Tex file - **Done**
+    * Tex file        - **Done**
     * Tables/Pictures -
+    * Proof Reading   - 
   * Chapter 8
-    * Tex file - **In Progress**
+    * Tex file        - **In Progress**
     * Tables/Pictures -
+    * Proof Reading   - 
   * Chapter 9
-    * Text - **In Progress** by ivand85
-    * Tables/Pictures -
+    * Text            - **Done** by ivand85
+    * Tables/Pictures - **Done** by ivand85
+    * Proof Reading   - 
   * Chapter 10
-    * Tex file - **Done** Completed by NPrescott
+    * Tex file        - **Done** Completed by NPrescott
     * Tables/Pictures -
+    * Proof Reading   - 
   * Chapter 11
-    * Text -
+    * Text            -
     * Tables/Pictures -
+    * Proof Reading   - 
 * Make front cover or similar cover -
 * Create back cover - 
-* Proofread!! - 
 * Compile and release -
