@@ -61,7 +61,7 @@ Each chapter has been ocr'd. Some of the chapters are quite long and split into 
     * Proof Reading   - 
   * Chapter 10
     * Tex file        - **Done** Completed by NPrescott
-    * Tables/Pictures -
+    * Tables/Pictures - **None**
     * Proof Reading   - 
   * Chapter 11
     * Text            -
