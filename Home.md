@@ -37,7 +37,7 @@ Each chapter has been ocr'd. Some of the chapters are quite long and split into 
     * Proof Reading   - 
   * Chapter 4
     * Tex file        - **Done**
-    * Tables/Pictures -
+    * Tables/Pictures - **Done** Completed by ivand85
     * Proof Reading   - 
   * Chapter 5
     * Tex file        - **Done**
