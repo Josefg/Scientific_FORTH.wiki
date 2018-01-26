@@ -40,7 +40,7 @@ Each chapter has been ocr'd. Some of the chapters are quite long and split into 
     * Tables/Pictures - **Done** Completed by ivand85
   * Chapter 6
     * Tex file        - 
-    * Tables/Pictures - **In Progress** ivand85
+    * Tables/Pictures - **Done** ivand85
   * Chapter 7
     * Tex file        -
     * Tables/Pictures -
