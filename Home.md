@@ -8,21 +8,16 @@ The project aims to recreate Scientific FORTH book in LaTeX as non-commercial fr
 
 ### Text to LaTeX
 Each chapter has been ocr'd. Some of the chapters are quite long and split into multiple sections. Chapter 1 has been converted into light LaTeX, i.e. formatting, bolding, and lists. Chapter 2 has heavier formatting.
-* Commands
-  * \bc{ code }                             - inline code bolded
-  * \regc{ code }                           - inline code
-  * \TallC{ word }                          - Spans the first letter across two lines
-  * \leftbar[1\linewidth] stuff \endleftbar - Creates a vertical bar to the left of the paragraph
-  * \dotrule{1\textwidth}                   - adds a horizontal dotted line across the page.
-  * \sepfootnote{"two digit chapter"_"two digit foot note number"} - pulls footnote from footnotes.tex
+
+"Scientific Forth.tex" has the created commands for formatting.
 
 ### Roadmap
 * Secure copyright permission from Harriet Noble - **Done** 
 * Scan book to pdf - **Done** (Completed with the help of the http://www.paperupgrade.org/)
 * Split chapters into files - **Done**
 * Convert pdf's into text - **Done** (Completed using tesseract-ocr)
-* Create LaTeX document class for book - **In Progress**
-* Convert text to light/formatted LaTeX -
+* Create LaTeX document class for book - 
+* Chapter by Chapter Progress -
   * Chapter 1
     * Tex file        - **Done**
     * Tables/Pictures - **None**
