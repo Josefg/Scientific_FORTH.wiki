@@ -26,37 +26,46 @@ Each chapter has been ocr'd. Some of the chapters are quite long and split into 
   * Chapter 1
     * Tex file        - **Done**
     * Tables/Pictures - **None**
+    * 1st Proofread   - **Done**
   * Chapter 2
     * Tex file        - **Done**
     * Tables/Pictures - **Done**
+    * 1st Proofread   - **Done**
   * Chapter 3
     * Tex file        - **Done** Completed by ivand85
     * Tables/Pictures - **Done** Completed by ivand85
+    * 1st Proofread   - **Done**
   * Chapter 4
     * Tex file        - **Done**
     * Tables/Pictures - **Done** Completed by ivand85
+    * 1st Proofread   - **In Progress**
   * Chapter 5
     * Tex file        - **Done**
     * Tables/Pictures - **Done** Completed by ivand85
+    * 1st Proofread   - 
   * Chapter 6
     * Tex file        - 
     * Tables/Pictures - **Done** ivand85
+    * 1st Proofread   - 
   * Chapter 7
     * Tex file        -
     * Tables/Pictures -
   * Chapter 8
     * Tex file        - **In Progress** Josef
     * Tables/Pictures -
+    * 1st Proofread   -
   * Chapter 9
     * Text            - **Done** by ivand85
     * Tables/Pictures - **Done** by ivand85
+    * 1st Proofread   - 
   * Chapter 10
     * Tex file        - **Done** Completed by NPrescott
     * Tables/Pictures - **None**
+    * 1st Proofread   - **Done**
   * Chapter 11
     * Text            -
     * Tables/Pictures -
+    * 1st Proofread   -
 * Make front cover or similar cover -
 * Create back cover - 
 * Compile and release -
-* Reader Proofing - 
