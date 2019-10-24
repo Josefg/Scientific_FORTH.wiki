@@ -41,7 +41,7 @@ Each chapter has been ocr'd. Some of the chapters are quite long and split into 
   * Chapter 6
     * Tex file        - **Done**
     * Tables/Pictures - **Done** ivand85
-    * 1st Proofread   - 
+    * 1st Proofread   - **Done**
   * Chapter 7
     * Tex file        - **Done**
     * Tables/Pictures -
