@@ -7,9 +7,7 @@ Julian V. Noble wrote Scientific FORTH in 1992. Scientific FORTH became a classi
 The project aims to recreate Scientific FORTH book in LaTeX as non-commercial free book. The hope is the FORTH community will help convert the book, much like the [Thinking FORTH](http://thinking-forth.sourceforge.net/) project.
 
 ### Text to LaTeX
-Each chapter has been ocr'd. Some of the chapters are quite long and split into multiple sections. Chapter 1 has been converted into light LaTeX, i.e. formatting, bolding, and lists. Chapter 2 has heavier formatting.
-
-"Scientific Forth.tex" has the created commands for formatting.
+Each chapter has been ocr'd. "Scientific Forth.tex" has the created commands for formatting.
 
 ### Roadmap
 * Secure copyright permission from Harriet Noble - **Done** 
@@ -44,6 +42,7 @@ Each chapter has been ocr'd. Some of the chapters are quite long and split into 
   * Chapter 7
     * Tex file        - **Done**
     * Tables/Pictures -
+    * 1st Proofread   -
   * Chapter 8
     * Tex file        - **In Progress** Josef
     * Tables/Pictures -
