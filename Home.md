@@ -44,7 +44,7 @@ Each chapter has been ocr'd. "Scientific Forth.tex" has the created commands for
     * Tables/Pictures -
     * 1st Proofread   -
   * Chapter 8
-    * Tex file        - **In Progress** Josef
+    * Tex file        - **Done**
     * Tables/Pictures -
     * 1st Proofread   -
   * Chapter 9
@@ -56,8 +56,13 @@ Each chapter has been ocr'd. "Scientific Forth.tex" has the created commands for
     * Tables/Pictures - **None**
     * 1st Proofread   - **Done**
   * Chapter 11
-    * Text            -
+    * Text            - **Done**
     * Tables/Pictures -
+    * 1st Proofread   -
+  * Index
+    * Text            -
+  * Bibliography
+    * Text            - **Done**
     * 1st Proofread   -
 * Make front cover or similar cover -
 * Create back cover - 
