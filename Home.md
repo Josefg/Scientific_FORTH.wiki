@@ -26,7 +26,7 @@ Each chapter has been ocr'd. "Scientific Forth.tex" has the created commands for
   * Chapter 3
     * Tex file        - **Done** Completed by ivand85
     * Tables/Pictures - **Done** Completed by ivand85
-    * 1st Proofread   - 
+    * 1st Proofread   - **Done**
   * Chapter 4
     * Tex file        - **Done**
     * Tables/Pictures - **Done** Completed by ivand85
