@@ -61,7 +61,7 @@ Each chapter has been ocr'd. "Scientific Forth.tex" has the created commands for
     * 1st Proofread   -
   * Index
     * Text            - **Done**
-    * Insertions      - In progress
+    * Insertions      - In Progress
   * Bibliography
     * Text            - **Done**
     * 1st Proofread   -
